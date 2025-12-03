@@ -1,11 +1,76 @@
 ---
-import Welcome from '../components/Welcome.astro';
-import Layout from '../layouts/Layout.astro';
-
-// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
-// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
+import '../styles/style.css';
 ---
 
-<Layout>
-	<Welcome />
-</Layout>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Portfolio Yousra - Développeuse Web</title>
+</head>
+<body>
+<!-- Header -->
+<header>
+    <nav>
+         <img src="/images/logo.png" alt="Logo Yousra" class="logo">
+        <ul>
+            <li><a href="#home">Accueil</a></li>
+            <li><a href="#about">À propos</a></li>
+            <li><a href="#projects">Projets</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- Accueil -->
+<section id="home">
+    <h1>Yousra Lahdar Développeuse Full-Stack </h1>
+    <div class="buttons">
+        <a href="https://github.com/Yousra-Lahdar" target="_blank" class="button"> GitHub</a>
+        <a href="#projects" class="button">Voir mes projets</a>
+        <a href="https://www.linkedin.com/in/yousra-lahdar-53507635b/" class="button">LinkedIn</a>
+
+
+    </div>
+</section>
+
+<!-- À propos -->
+<section id="about">
+    <h2>À propos de moi</h2>
+    <p>Attirée depuis longtemps par les nouvelles technologies, je me suis lancée dans le développement web en 2025, en France. Passionnée aussi bien par le front-end que par le back-end, j’aime créer des sites modernes, créatifs et adaptés aux besoins de chaque client. En dehors du développement, je suis également passionnée par les mathématiques, qui stimulent ma logique au quotidien.</p>
+</section>
+
+<!-- Projets -->
+<section id="projects">
+    <h2>Mes Projets</h2>
+    <div class="projects-grid">
+        <div class="project-card">
+            <img src="/images/youtube-clone.png" alt="YouTube Clone">
+            <h3>YouTube Clone</h3>
+            <p>Page principale type YouTube avec JS et manipulation du DOM.</p>
+            <a href="#">Voir le projet</a>
+        </div>
+        <div class="project-card">
+            <img src="/images/products-app.png" alt="Application Produits">
+            <h3>Application de gestion de produits</h3>
+            <p>React + Spring Boot pour gérer un catalogue et un panier.</p>
+            <a href="#">Voir le projet</a>
+        </div>
+    </div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+    <h2>Contact</h2>
+    <form>
+        <input type="text" name="name" placeholder="Nom">
+        <input type="email" name="email" placeholder="Email">
+        <textarea name="message" placeholder="Message"></textarea>
+        <button type="submit">Envoyer</button>
+    </form>
+</section>
+
+<footer>
+    &copy; 2025 Yousra - Tous droits réservés
+</footer>
+</body>
+</html>
